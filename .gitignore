@@ -138,3 +138,12 @@ slurm**/
 *.err
 *.slurm
 .vscode/
+
+# Dataset contents (keep folder structure but ignore contents)
+dataset/*
+!dataset/README.md
+!dataset/*.txt
+!dataset/*.npy
+
+# KIT dataset files
+kit/
